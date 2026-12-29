@@ -1,0 +1,1 @@
+async function load(){let r=await fetch('/api/programme');let d=await r.json();result.textContent=JSON.stringify(d,null,2)}
